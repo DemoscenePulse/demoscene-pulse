@@ -1,0 +1,33 @@
+DemoScene Pulse - third-party notices
+=====================================
+
+DemoScene Pulse is free to use. It is built with the following software and fonts,
+which belong to their authors and are used under their licences.
+
+Libraries
+---------
+Python                 - Python Software Foundation License
+Tkinter / Tcl/Tk       - Tcl/Tk license (BSD-style)
+miniaudio (pyminiaudio)- MIT License / public domain (miniaudio by David Reid)
+Pillow                 - MIT-CMU (HPND) License
+NumPy                  - BSD 3-Clause License
+pystray                - LGPL v3
+python-vlc             - LGPL v2.1 or later (VLC itself is not included; it is used only if installed)
+soundcard              - BSD 3-Clause License
+cffi                   - MIT License
+PyInstaller bootloader - GPL v2 with a special exception that allows distributing
+                         programs built with it under any licence
+
+Fonts (SIL Open Font License 1.1)
+---------------------------------
+Press Start 2P  - CodeMan38
+VT323           - Peter Hull
+Space Grotesk   - Florian Karsten
+
+Stations and pictures
+---------------------
+Radio stations belong to their owners. DemoScene Pulse is an independent player and is
+not affiliated with any station; it plays their public streams unchanged.
+Slideshow pictures are loaded from public sources (pouet.net, Wikimedia Commons,
+archive.org) while the program runs. None are included in the download; their
+authors and licences are shown with each picture where the source provides them.

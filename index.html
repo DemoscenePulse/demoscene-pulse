@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DemoScene Pulse – demoscene &amp; game-music radio player for Windows</title>
+<meta name="description" content="DemoScene Pulse is a free Windows radio player for demoscene, tracker (mod) and game-music stations, with retro Amiga, Atari, C64 and tracker skins, a scene-art slideshow and CRT full-screen effects.">
+<meta name="keywords" content="demoscene, radio player, tracker music, mod music, game music, Amiga, Atari, C64, ZX Spectrum, cracktro, ericade.radio, Windows">
+<meta property="og:title" content="DemoScene Pulse">
+<meta property="og:description" content="Free Windows radio player for demoscene, tracker and game-music stations, with retro skins and CRT effects.">
+<meta property="og:image" content="https://demoscenepulse.github.io/demoscene-pulse/screenshots/full-screen-crt.jpg">
+<link rel="icon" href="favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#05050f; --panel:#0d0d24; --line:#3b3bff; --text:#d8dcff; --dim:#8a90c8; --hot:#ff3fa4; --gold:#ffe14a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:'VT323', monospace; font-size:22px; line-height:1.35; }
+  a { color:var(--gold); }
+  .copper { height:18px; background:linear-gradient(180deg,#5a1200,#c8500a,#ffd23f,#c8500a,#5a1200); }
+  .copper.blue { background:linear-gradient(180deg,#001a5a,#1f6fff,#a8e4ff,#1f6fff,#001a5a); }
+  header { text-align:center; padding:48px 16px 28px; }
+  header img { width:72px; height:72px; image-rendering:pixelated; }
+  h1 { font-family:'Press Start 2P', monospace; font-size:clamp(22px,4.6vw,44px); margin:16px 0 10px; color:#fff;
+       text-shadow:3px 3px 0 var(--hot), -2px -2px 0 #3b8bff; letter-spacing:2px; }
+  .tag { color:var(--dim); font-size:24px; margin:0; }
+  main { max-width:1040px; margin:0 auto; padding:0 18px 40px; }
+  .buttons { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin:28px 0 10px; }
+  .btn { font-family:'Press Start 2P', monospace; font-size:14px; text-decoration:none; padding:16px 22px; border:3px solid;
+         display:inline-block; min-height:48px; }
+  .btn.dl { background:var(--hot); color:#fff; border-color:#ffb3dc; }
+  .btn.kofi { background:#0d0d24; color:var(--gold); border-color:var(--gold); }
+  .btn:hover { filter:brightness(1.15); }
+  .small { text-align:center; color:var(--dim); font-size:19px; margin:6px 0 0; }
+  h2 { font-family:'Press Start 2P', monospace; font-size:16px; color:var(--gold); margin:46px 0 16px; }
+  .box { background:var(--panel); border:2px solid var(--line); padding:18px 22px; }
+  ul { margin:0; padding-left:22px; }
+  li { margin:4px 0; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+  figure { margin:0; background:var(--panel); border:2px solid var(--line); padding:8px; }
+  figure img { width:100%; height:auto; display:block; }
+  figcaption { color:var(--dim); font-size:19px; padding:6px 2px 0; }
+  .wide { grid-column:1 / -1; }
+  .scroller { overflow:hidden; white-space:nowrap; background:#000; border-top:2px solid var(--line); border-bottom:2px solid var(--line);
+              font-family:'Press Start 2P', monospace; font-size:14px; color:var(--gold); padding:12px 0; }
+  .scroller span { display:inline-block; padding-left:100%; animation:scroll 28s linear infinite; }
+  @keyframes scroll { to { transform:translateX(-100%); } }
+  @media (prefers-reduced-motion: reduce) { .scroller span { animation:none; padding-left:16px; } }
+  footer { text-align:center; color:var(--dim); font-size:18px; padding:26px 16px 40px; }
+</style>
+</head>
+<body>
+<div class="copper" aria-hidden="true"></div>
+<header>
+  <img src="icon.png" alt="DemoScene Pulse icon">
+  <h1>DEMOSCENE PULSE</h1>
+  <p class="tag">A free Windows radio player for demoscene, tracker and game-music stations.</p>
+</header>
+<div class="scroller" aria-hidden="true"><span>NOW PLAYING ... TRACKER MUSIC, DEMO TUNES AND GAME REMIXES ... AMIGA - ATARI - C64 - SPECTRUM - CPC - PC ... GREETINGS TO ALL SCENERS ...</span></div>
+<main>
+  <div class="buttons">
+    <a class="btn dl" href="https://github.com/DemoscenePulse/demoscene-pulse/releases/latest">DOWNLOAD FOR WINDOWS</a>
+    <a class="btn kofi" href="https://ko-fi.com/happybyte">BUY ME A COFFEE ON KO-FI</a>
+  </div>
+  <p class="small">Free. Windows 10 / 11. Unzip and run, no installer.</p>
+
+  <h2>WHAT IT IS</h2>
+  <div class="box">
+    <p style="margin-top:0">DemoScene Pulse plays internet radio stations full of tracker music, demo soundtracks and game-music remixes, and wraps them in the look of the machines that made them. Pick a skin, watch the spectrum bars, and let the scene-art slideshow run on your second screen.</p>
+    <ul>
+      <li>Ready-made station list (ericade.radio and other scene and game-music stations) – add your own by pasting a link</li>
+      <li>17 retro skins: Amiga Workbench and Boing, Atari, C64, ZX Spectrum, Amstrad CPC, FastTracker 2, Impulse Tracker, cracktro, keygen, Teletext and more</li>
+      <li>Track titles, recently played list, liked tracks and one-click lookup</li>
+      <li>Picture slideshow: scene art, retro computers, classic magazine covers, cult demos and your own pictures</li>
+      <li>Full screen with realistic CRT effects, TV frames, transitions and a smooth title scroller</li>
+      <li>Record what you hear, global hotkeys, demoparty calendar, mini player and always-on-top</li>
+    </ul>
+  </div>
+
+  <h2>SCREENSHOTS</h2>
+  <div class="shots">
+    <figure><img src="screenshots/main-demoscene.png" alt="Main window in the Demoscene skin"><figcaption>Demoscene skin</figcaption></figure>
+    <figure><img src="screenshots/skin-amiga-boing.png" alt="Main window in the Amiga Boing skin"><figcaption>Amiga Boing skin</figcaption></figure>
+    <figure><img src="screenshots/skin-fasttracker2.png" alt="Main window in the FastTracker 2 skin"><figcaption>FastTracker 2 skin</figcaption></figure>
+    <figure class="wide"><img src="screenshots/full-screen-crt.jpg" alt="Full-screen slideshow with CRT effect and TV frame"><figcaption>Full screen with the CRT effect and TV frame</figcaption></figure>
+  </div>
+
+  <h2>BEFORE YOU START</h2>
+  <div class="box">
+    <ul>
+      <li><b>Windows warning:</b> the program is not signed, so Windows may say “Windows protected your PC”. Click <i>More info</i> → <i>Run anyway</i>. Some antivirus programs also wrongly flag small Python-made programs.</li>
+      <li><b>Stations:</b> DemoScene Pulse is an independent player. The stations belong to their owners and DSP is not affiliated with them. It simply plays their public streams.</li>
+      <li><b>Pictures:</b> slideshow pictures are loaded from public sources while the program runs; none are included in the download.</li>
+    </ul>
+  </div>
+
+  <h2>SUPPORT</h2>
+  <div class="box">
+    <p style="margin:0">DemoScene Pulse is free. If it brightens your listening, a coffee on <a href="https://ko-fi.com/happybyte">Ko-fi</a> keeps the copper bars rolling.</p>
+  </div>
+</main>
+<div class="copper blue" aria-hidden="true"></div>
+<footer>DemoScene Pulse · made by a retro and demoscene fan · <a href="THIRD-PARTY-NOTICES.txt">third-party notices</a></footer>
+</body>
+</html>
