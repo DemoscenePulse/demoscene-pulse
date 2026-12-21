@@ -8,7 +8,7 @@
 <meta name="keywords" content="demoscene, radio player, tracker music, mod music, game music, Amiga, Atari, C64, ZX Spectrum, cracktro, ericade.radio, Windows">
 <meta property="og:title" content="DemoScene Pulse">
 <meta property="og:description" content="Free Windows radio player for demoscene, tracker and game-music stations, with retro skins and CRT effects.">
-<meta property="og:image" content="https://demoscenepulse.github.io/demoscene-pulse/screenshots/full-screen-crt.jpg">
+<meta property="og:image" content="https://demoscenepulse.github.io/demoscene-pulse/screenshots/shot-00-fullscreen.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <link rel="canonical" href="https://demoscenepulse.github.io/demoscene-pulse/">
@@ -17,15 +17,15 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="DemoScene Pulse – demoscene & game-music radio player">
 <meta name="twitter:description" content="Free Windows radio player for demoscene, tracker and game-music stations, with retro skins and CRT effects.">
-<meta name="twitter:image" content="https://demoscenepulse.github.io/demoscene-pulse/screenshots/full-screen-crt.jpg">
+<meta name="twitter:image" content="https://demoscenepulse.github.io/demoscene-pulse/screenshots/shot-00-fullscreen.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"DemoScene Pulse",
  "operatingSystem":"Windows 10, Windows 11","applicationCategory":"MultimediaApplication",
  "description":"Free Windows radio player for demoscene, tracker (mod) and game-music stations, with retro Amiga, Atari, C64 and tracker skins, a scene-art slideshow and CRT full-screen effects.",
  "url":"https://demoscenepulse.github.io/demoscene-pulse/",
  "downloadUrl":"https://github.com/DemoscenePulse/demoscene-pulse/releases/latest",
- "screenshot":"https://demoscenepulse.github.io/demoscene-pulse/screenshots/full-screen-crt.jpg",
- "softwareVersion":"0.14","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}}
+ "screenshot":"https://demoscenepulse.github.io/demoscene-pulse/screenshots/shot-00-fullscreen.jpg",
+ "softwareVersion":"0.17","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}}
 </script>
 <link rel="icon" href="favicon.ico">
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
@@ -58,6 +58,15 @@
   figure img { width:100%; height:auto; display:block; }
   figcaption { color:var(--dim); font-size:19px; padding:6px 2px 0; }
   .wide { grid-column:1 / -1; }
+  .hero { margin:26px 0 0; background:var(--panel); border:2px solid var(--line); padding:8px; }
+  .hero img { width:100%; height:auto; display:block; }
+  figure a { display:block; }
+  h3 { font-family:'Press Start 2P', monospace; font-size:12px; color:#9cc4ff; margin:26px 0 10px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:12px; }
+  .gallery a { display:block; background:var(--panel); border:2px solid var(--line); padding:6px; text-decoration:none; }
+  .gallery a:hover { border-color:var(--gold); }
+  .gallery img { width:100%; height:auto; display:block; }
+  .gallery span { display:block; color:var(--dim); font-size:18px; padding:4px 2px 0; }
   .scroller { overflow:hidden; white-space:nowrap; background:#000; border-top:2px solid var(--line); border-bottom:2px solid var(--line);
               font-family:'Press Start 2P', monospace; font-size:14px; color:var(--gold); padding:12px 0; }
   .scroller span { display:inline-block; padding-left:100%; animation:scroll 28s linear infinite; }
@@ -77,15 +86,16 @@
 <main>
   <div class="buttons">
     <a class="btn dl" href="https://github.com/DemoscenePulse/demoscene-pulse/releases/latest">DOWNLOAD FOR WINDOWS</a>
-    <a class="btn kofi" href="https://ko-fi.com/happybyte"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 16 16" style="vertical-align:-5px;margin-right:10px"><rect x="1" y="1" width="14" height="14" fill="#2a64d8"/><rect x="13" y="1" width="2" height="2" fill="#0d0d24"/><rect x="4" y="1" width="7" height="5" fill="#c9ced8"/><rect x="8" y="2" width="2" height="3" fill="#2a64d8"/><rect x="3" y="8" width="10" height="6" fill="#f4f1e6"/><rect x="5" y="9" width="1" height="1" fill="#0b0b22"/><rect x="10" y="9" width="1" height="1" fill="#0b0b22"/><rect x="5" y="11" width="6" height="1" fill="#0b0b22"/></svg>BUY ME A FLOPPY ON KO-FI</a>
   </div>
   <p class="small">Free. Windows 10 / 11. Unzip and run, no installer.</p>
+
+  <figure class="hero"><a href="screenshots/shot-00-fullscreen.jpg" target="_blank" rel="noopener"><img src="screenshots/shot-00-fullscreen.jpg" alt="DemoScene Pulse full screen with CRT effect, TV frame and title scroller"></a><figcaption>Full screen: realistic CRT effect, TV frame and the title scroller</figcaption></figure>
 
   <h2>WHAT IT IS</h2>
   <div class="box">
     <p style="margin-top:0">DemoScene Pulse plays internet radio stations full of tracker music, demo soundtracks and game-music remixes, and wraps them in the look of the machines that made them. Pick a skin, watch the spectrum bars, and let the scene-art slideshow run on your second screen.</p>
     <ul>
-      <li>Ready-made station list (ericade.radio and other scene and game-music stations) – add your own by pasting a link</li>
+      <li>Ready-made station list – ericade.radio, Nectarine, Kohina, CVGM, SLAY Radio, SceneSat and its guests (The MOD Station, modules.pl, The SID Station, The DOS Station, Rainwave...) – and you can add your own by pasting a link</li>
       <li>17 retro skins: Amiga Workbench and Boing, Atari, C64, ZX Spectrum, Amstrad CPC, FastTracker 2, Impulse Tracker, cracktro, keygen, Teletext and more</li>
       <li>Track titles, recently played list, liked tracks and one-click lookup</li>
       <li>Picture slideshow: scene art, retro computers, classic magazine covers, cult demos and your own pictures</li>
@@ -95,11 +105,14 @@
   </div>
 
   <h2>SCREENSHOTS</h2>
+  <p class="small" style="text-align:left;margin:0 0 10px">Click a picture to see it full size.</p>
   <div class="shots">
-    <figure><img src="screenshots/main-demoscene.png" alt="Main window in the Demoscene skin"><figcaption>Demoscene skin</figcaption></figure>
-    <figure><img src="screenshots/skin-amiga-boing.png" alt="Main window in the Amiga Boing skin"><figcaption>Amiga Boing skin</figcaption></figure>
-    <figure><img src="screenshots/skin-fasttracker2.png" alt="Main window in the FastTracker 2 skin"><figcaption>FastTracker 2 skin</figcaption></figure>
-    <figure class="wide"><img src="screenshots/full-screen-crt.jpg" alt="Full-screen slideshow with CRT effect and TV frame"><figcaption>Full screen with the CRT effect and TV frame</figcaption></figure>
+    <figure class="wide"><a href="screenshots/shot-01-amiga-wb13.png" target="_blank" rel="noopener"><img src="screenshots/shot-01-amiga-wb13.png" alt="DemoScene Pulse – Amiga Workbench 1.3 skin with the picture slideshow" loading="lazy"></a><figcaption>Amiga Workbench 1.3 skin with the picture slideshow</figcaption></figure>
+    <figure class="wide"><a href="screenshots/shot-02-amiga-wb31.png" target="_blank" rel="noopener"><img src="screenshots/shot-02-amiga-wb31.png" alt="DemoScene Pulse – Amiga Workbench 3.1 skin" loading="lazy"></a><figcaption>Amiga Workbench 3.1 skin</figcaption></figure>
+    <figure><a href="screenshots/shot-03-amiga-boing.png" target="_blank" rel="noopener"><img src="screenshots/shot-03-amiga-boing.png" alt="DemoScene Pulse – Amiga Boing skin" loading="lazy"></a><figcaption>Amiga Boing skin</figcaption></figure>
+    <figure><a href="screenshots/shot-06-keygen.png" target="_blank" rel="noopener"><img src="screenshots/shot-06-keygen.png" alt="DemoScene Pulse – Cracktro keygen skin" loading="lazy"></a><figcaption>Cracktro keygen skin</figcaption></figure>
+    <figure class="wide"><a href="screenshots/shot-04-atari-st-gem.png" target="_blank" rel="noopener"><img src="screenshots/shot-04-atari-st-gem.png" alt="DemoScene Pulse – Atari ST GEM skin" loading="lazy"></a><figcaption>Atari ST GEM skin</figcaption></figure>
+    <figure class="wide"><a href="screenshots/shot-05-zx-spectrum.png" target="_blank" rel="noopener"><img src="screenshots/shot-05-zx-spectrum.png" alt="DemoScene Pulse – ZX Spectrum skin" loading="lazy"></a><figcaption>ZX Spectrum skin</figcaption></figure>
   </div>
 
   <h2>BEFORE YOU START</h2>
@@ -113,7 +126,8 @@
 
   <h2>SUPPORT</h2>
   <div class="box">
-    <p style="margin:0">DemoScene Pulse is free. If it brightens your listening, <a href="https://ko-fi.com/happybyte">buy me a floppy on Ko-fi</a> 💾 – every floppy keeps the copper bars rolling.</p>
+    <p style="margin:0 0 16px">DemoScene Pulse is free. If it brightens your listening, <a href="https://ko-fi.com/happybyte">buy me a floppy on Ko-fi</a> 💾 – every floppy keeps the copper bars rolling.</p>
+      <div style="text-align:center"><a class="btn kofi" href="https://ko-fi.com/happybyte"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 16 16" style="vertical-align:-5px;margin-right:10px"><rect x="1" y="1" width="14" height="14" fill="#2a64d8"/><rect x="13" y="1" width="2" height="2" fill="#0d0d24"/><rect x="4" y="1" width="7" height="5" fill="#c9ced8"/><rect x="8" y="2" width="2" height="3" fill="#2a64d8"/><rect x="3" y="8" width="10" height="6" fill="#f4f1e6"/><rect x="5" y="9" width="1" height="1" fill="#0b0b22"/><rect x="10" y="9" width="1" height="1" fill="#0b0b22"/><rect x="5" y="11" width="6" height="1" fill="#0b0b22"/></svg>BUY ME A FLOPPY ON KO-FI</a></div>
   </div>
 </main>
 <div class="copper blue" aria-hidden="true"></div>
